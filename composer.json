@@ -1,0 +1,26 @@
+{
+    "name": "dooz/todo",
+    "version": "1.0.0",
+    "description": "Dooz Todo - Simple task management for tenants",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Dooz Team",
+            "email": "dev@dooz.local"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Dooz\\Todo\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Dooz\\Todo\\TodoServiceProvider"
+            ]
+        }
+    },
+    "require": {}
+}
