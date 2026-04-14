@@ -1,0 +1,46 @@
+name: dooz-todo
+display_name: Todo
+description: Simple todo list and task tracking app
+version: 1.0.0
+min_core_version: 1.0.0
+category: productivity
+author: Dooz Team
+pricing_type: free
+type: app
+
+dependencies:
+  required: []
+  optional: []
+
+permissions:
+  - name: todo.view
+    display_name: View Todos
+    description: View todo items
+    default_roles: [admin, manager, user]
+  - name: todo.manage
+    display_name: Manage Todos
+    description: Create, edit, and delete todos
+    default_roles: [admin, manager, user]
+
+navigation:
+  - label: Todo
+    route: dooz-todo.index
+    icon: check-circle
+    sort: 50
+    permissions: [todo.view]
+
+ai_tools: []
+
+events:
+  emitted: []
+  listened: []
+
+widgets: []
+
+pricing_plans:
+  - name: free
+    price: 0
+    currency: USD
+    interval: month
+    seat_limit: -1
+    features: [todo.view, todo.manage]
